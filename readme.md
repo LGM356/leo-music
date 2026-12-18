@@ -1,23 +1,27 @@
 
 ## Screenshots
-<img width="1461" height="942" alt="image" src="https://github.com/user-attachments/assets/a0bc8620-1482-4fa7-9201-821fe7549035" />
-<img width="1456" height="943" alt="image" src="https://github.com/user-attachments/assets/6c42e7ed-d5ba-43a1-865b-934f808c0c71" />
-<img width="1450" height="955" alt="image" src="https://github.com/user-attachments/assets/7a006809-cb03-4219-8e94-01b07fdee61a" />
+<img width="1917" height="1018" alt="image" src="https://github.com/user-attachments/assets/d93ef926-3520-40bf-ad99-ec6e4cae4bf4" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/3e89dd90-9a4c-4764-a8b7-2adcedb7d58f" />
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/1e98e73b-cb59-4e45-be15-10836da9a4af" />
+
 
 ### Home Studio — Speed Dial, Quick Picks & Liquid Glass Dock
-<img width="1457" height="942" alt="image" src="https://github.com/user-attachments/assets/61eaea39-4f7f-44a1-a405-41ed307e63ae" />
+<img width="1917" height="1012" alt="image" src="https://github.com/user-attachments/assets/4dea66b0-cee4-47b9-a9d9-19c518ea2f3d" />
+
 
 
 ### Now Playing — Native 1080p Music Video, Wavy Scrubber & Live Up Next Queue
-<img width="620" height="352" alt="image" src="https://github.com/user-attachments/assets/51006e68-3bd3-4078-a2f5-529e3ed5668c" />
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/3820368b-2d78-4e22-8b57-634eec8e86cf" />
+
 
 
 ### Floating Liquid Glass Player Bar
 
 
 ### Leo Studio Pro — Liquid Glass Blur & Optical Customization
-<img width="1445" height="925" alt="image" src="https://github.com/user-attachments/assets/dc5a565e-083c-42bc-bb73-477ed2852c8c" />
 
+<img width="1917" height="1015" alt="image" src="https://github.com/user-attachments/assets/f62881e0-9a0c-4483-87f6-7cef779ed1e8" />
 
 | Motion Physics Engine | Studio Audio DSP Effects |
 | :---: | :---: |
