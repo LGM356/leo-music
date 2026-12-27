@@ -1,0 +1,9 @@
+{
+  "version": "15.3.7",
+  "release_date": "2026-12-25",
+  "title": "Leo Music Studio v15.3.7 — 50 Desktop Widgets + Custom Creator & Cosmic Karaoke Sing-Along Studio",
+  "notes": "Adds Desktop Widgets Studio (50 curated widgets across 10 shapes x 5 themes + full Custom Widget Creator pinned interactively to your Windows desktop with drag-and-drop & live controls) and Cosmic Karaoke Sing-Along Studio (a completely transformed neon concert-stage world connected live to Leo Music with mic capture, vocal removal keeping background music, Generate Song MP3 mastering, and Share MP4 cover video export).",
+  "asset_name": "Leo_Music_Studio_v15.3.7_Setup.exe",
+  "asset_url": "https://github.com/LGM356/leo-music/releases/latest/download/Leo_Music_Studio_v15.3.7_Setup.exe",
+  "releases_url": "https://github.com/LGM356/leo-music/releases"
+}
